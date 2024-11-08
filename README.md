@@ -1,6 +1,6 @@
 # CSV-Processor-Project
 A project to show the data from a csv file in a user interface.
-# remember to delete unneeded rows from CSV
+# Remember to delete unneeded rows from CSV
 # REMEMBER TO REFERENCE PANADAS/ OTHER CODE USED 
 # IDEAS   OF THINGS TO ADD (TEMPORARY)
 All votes 
