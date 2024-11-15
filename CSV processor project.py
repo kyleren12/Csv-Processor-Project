@@ -1,6 +1,11 @@
 from functions import functions
 import csv
 
+# --- opening the CSV file ---
+with open('Data.csv', newline='') as csvfile:      # From lecture week8 ppt Added with to the beggining as it would not open otherwise 
+    reader = csv.DictReader(csvfile)
+    for row in reader:       
+        print(row)
 
 
 

@@ -1,5 +1,3 @@
-House of Commons General Election 2024 results by constituency,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-[Note 1] [Note 2],,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ONS ID,ONS region ID,Constituency name,Region name,Country name,Constituency type,Member first name,Member surname,Member gender,Result,First party,Second party,Electorate,Valid votes,Invalid votes,Majority,Con,Lab,LD,RUK,Green,SNP,PC,DUP,SF,SDLP,UUP,APNI,All other candidates,Of which other winner
 W07000081,W92000004,Aberafan Maesteg,Wales,Wales,County,Stephen,Kinnock,Male,Lab hold,Lab,RUK,"72,580","35,755",79,"10,354","2,903","17,838",916,"7,484","1,094",0,"4,719",0,0,0,0,0,801,0
 S14000060,S92000003,Aberdeen North,Scotland,Scotland,Burgh,Kirsty,Blackman,Female,SNP hold,SNP,Lab,"75,925","42,095",115,"1,760","5,881","12,773","2,583","3,781","1,275","14,533",0,0,0,0,0,0,"1,269",0
@@ -651,18 +649,3 @@ E14001603,E12000009,Yeovil,South West,England,County,Adam,Dance,Male,LD gain fro
 W07000112,W92000004,Ynys M“n,Wales,Wales,County,Llinos,Medi,Female,PC gain from Con,PC,Con,"53,141","32,628",79,637,"9,953","7,619",439,"3,223",604,0,"10,590",0,0,0,0,0,200,0
 E14001604,E12000003,York Central,Yorkshire and The Humber,England,Borough,Rachael,Maskell,Female,Lab hold,Lab,Con,"79,557","43,323",228,"19,154","5,383","24,537","3,051","4,721","5,185",0,0,0,0,0,0,0,446,0
 E14001605,E12000003,York Outer,Yorkshire and The Humber,England,County,Luke,Charters,Male,Lab gain from Con,Lab,Con,"76,228","51,106",184,"9,391","13,770","23,161","5,496","5,912","2,212",0,0,0,0,0,0,0,555,0
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"[Note 1] Candidates standing as ""Independent"" will not have an Electoral Commission party ID. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-[Note 2] This file contains data structured as an Excel table for accessibility reasons. If you want to disable this  right click on the data  click ?Table?  and then ?Convert to range?.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Available from ,https://commonslibrary.parliament.uk/research-briefings/cbp-10009,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Title,HoC GE2024 results by constituency,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Description,Complete election results by constituency for the 2024 General Election. ,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Authors,Carl Baker  Anna Buck  Richard Cracknell  Emily Davis  Louie Pollock  Michael Smethurst  Robert Brook,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Last updated,Thursday  12th September 2024,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Citation,cbp-10009,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Publisher,House of Commons Library,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Publisher URL,https://commonslibrary.parliament.uk,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Licence,Open Parliament Licence,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Licence URL,https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Contact,papers@parliament.uk,,,,,,,,,,,,,,,,,,,,,,,,,,,,
