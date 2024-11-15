@@ -1,4 +1,5 @@
 from functions import functions
+from classes import classes
 import csv
 
 # --- opening the CSV file ---
@@ -7,7 +8,7 @@ try:
         reader = csv.DictReader(csvfile)
         for row in reader:       
             print(row)
-except FileNotFoundError:
+except FileNotFoundError:     
     print("No file found")
 else:
     print("Invalid file")
