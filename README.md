@@ -28,9 +28,4 @@ votes by party for constituency
 4. Reigion
 5. Complete/ full data set
 
-# what i need to manipulate about the CSV file
 
-1. remove top 2 rows
-2. remove first two colums
-3. remove rows 654 onward
-   This is because they are unneeded
