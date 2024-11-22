@@ -14,18 +14,22 @@ else:
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
-Choice = ["constituents","Party","MP"]
-Choicenum = 0
-for choices in Choice :
-    print(Choicenum,":\t\t",choices)
-    Choicenum +=1
-print(len(Choice))
-pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
-try:
-    if pick >=1 or pick <= len(Choice):
-        print("good choice")
-except:        
-    print("sorry that is not a correct choice")
+# --- Main code body ---
+Running = True
+while Running == True:
+
+    Choice = ["constituents","Party","MP"]
+    Choicenum = 1
+    for choices in Choice :
+        print(Choicenum,":\t\t",choices)
+        Choicenum +=1
+    print(len(Choice))
+    pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
+    try:
+        if pick >=1 or pick <= len(Choice):
+            print("good choice")
+    except:        
+        print("sorry that is not a correct choice")
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
