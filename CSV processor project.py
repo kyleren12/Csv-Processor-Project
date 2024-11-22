@@ -8,7 +8,7 @@ try:
         reader = csv.DictReader(csvfile)
 except FileNotFoundError:     
     print("No file found")
-else:
+except:
     print("Invalid file")
 
 # --- Welcome message ---
