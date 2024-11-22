@@ -6,7 +6,7 @@ import csv
 try:
     with open('Data.csv', newline='') as csvfile:     
         reader = csv.DictReader(csvfile)
-except FileNotFoundError:     
+except FileNotFoundError:
     print("No file found")
 except:
     print("Invalid file")
@@ -23,7 +23,7 @@ while Running == True:
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
         Choicenum +=1
-    print(len(Choice))
+  #  print(len(Choice))
     pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
     try:
         if pick >=1 or pick <= len(Choice):
