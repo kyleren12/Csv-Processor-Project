@@ -1,5 +1,5 @@
 from functions import functions
-from classes import constituency
+from classes import Constituency
 import csv
 
 # --- opening the CSV file ---
