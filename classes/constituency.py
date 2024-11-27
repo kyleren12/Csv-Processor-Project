@@ -4,6 +4,8 @@ class Constituency:
         self.__Region = region
         self.__Country = country
         self.__Ctype = ctype
+        self.description= {'Constituency name':self.__Name,'Region name':self.__Region,'Constituency type':self.__Ctype,'Country' :self.__Country}
+
         
     def __name__(self):         # change to have 1 which has all called __str__ and specifically name all else
         return self.__Name
