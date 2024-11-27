@@ -1,5 +1,7 @@
 from functions import functions
 from classes import Constituency
+from classes import Mp 
+from classes import Party
 import csv
 
 # --- opening the CSV file ---

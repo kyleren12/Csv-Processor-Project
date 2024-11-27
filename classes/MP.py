@@ -1,7 +1,7 @@
 class Mp:
-    def __init__(self,name,region,country,ctype):
+    def __init__(self,name,party,gender,votes):
         self.__MName = name #2 underscores makes it private
-        self.__Region = region
-        self.__Country = country
-        self.__Ctype = ctype
-        self.description= {'Mp name':self.__MName,'Region name':self.__Region,'Constituency type':self.__Ctype,'Country' :self.__Country}
+        self.__MParty = party
+        self.__MGender = gender
+        self.__MVotes = votes
+        self.description= {'Mp name':self.__MName,'Mp party':self.__MParty,'Mp gender':self.__MGender,'Mp votes' :self.__MVotes}
