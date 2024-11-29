@@ -13,6 +13,7 @@ except FileNotFoundError:
 except:
     print("Invalid file")
 
+CSV_list = []
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
