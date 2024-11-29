@@ -1,5 +1,7 @@
 from functions import functions
 from classes import Constituency
+from classes import Mp 
+from classes import Party
 import csv
 
 # --- opening the CSV file ---
@@ -11,6 +13,7 @@ except FileNotFoundError:
 except:
     print("Invalid file")
 
+CSV_list = []
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
