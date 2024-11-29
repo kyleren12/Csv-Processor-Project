@@ -1,19 +1,24 @@
 from functions import functions
 from classes import Constituency
-from classes import Mp 
+from classes import Mp
 from classes import Party
 import csv
 
 # --- opening the CSV file ---
 try:
-    with open('Data.csv', newline='') as csvfile:     
+    with open('Data.csv', newline = '') as csvfile:     
         reader = csv.DictReader(csvfile)
+        for row in reader:
+            print(row)
 except FileNotFoundError:
     print("No file found")
-except:
-    print("Invalid file")
+except Exception as e:
+    print(f"unexpected error is  {e}")
 
-CSV_list = []
+
+
+
+'''
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -36,3 +41,4 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
+'''

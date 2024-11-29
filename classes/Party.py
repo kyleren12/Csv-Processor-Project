@@ -1,3 +1,3 @@
-class Party(Mp):
+class Party:
     def __init__(self,):
         pass
