@@ -6,7 +6,7 @@ import csv
 
 # --- opening the CSV file ---
 try:
-    with open('Data.csv', newline = '') as csvfile:     
+    with open('Data.csv', encoding="utf-8" ) as csvfile:     
         reader = csv.DictReader(csvfile)
         for row in reader:
             print(row)
