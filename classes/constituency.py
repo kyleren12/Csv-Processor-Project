@@ -7,7 +7,7 @@ class Constituency:
         self.description= {'Constituency name':self.__Name,'Region name':self.__Region,'Constituency type':self.__Ctype,'Country' :self.__Country} # -- Based on code seen in powerpoint 8
 
 # --- Functions for class ---        
-    def __name__(self):  #fix   
+    def __name__(self):    
         return self.__Name 
     def __region__(self):
         return self.__Region

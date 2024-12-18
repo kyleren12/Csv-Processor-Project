@@ -27,7 +27,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
 
-    Choice = ["constituents","Party","MP"] #Choices for main menu
+    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
