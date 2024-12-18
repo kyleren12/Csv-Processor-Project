@@ -4,20 +4,37 @@ from classes import Constituency
 from classes import Mp
 from classes import Party
 import csv
+constituency_objectlist = []
+def create_constituency_objects(row):
+    constituency_object = Constituency(row)
+    constituency_objectlist.append(constituency_object)
 
+def create_Mp_objects(row):
+    pass
+def create_Party_objects():
+    pass
+
+data = []
+tnum = 0
 # --- opening the CSV file ---
 try:
     with open('Data.csv', encoding="utf-8" ) as csvfile:     
         reader = csv.DictReader(csvfile)
-        '''for row in reader:
-            print(row)'''
+        for row in reader:
+            if tnum > 0:
+                data.append(row)
+            tnum += 1    
+  #  print(data) - testing the data
+
 except FileNotFoundError:
     print("No file found")
 except Exception as e:
     print(f"unexpected error is  {e}")
 
-
-
+for row in data: 
+    create_constituency_objects(row)
+    create_Mp_objects(row)
+    # add constituency to party
 
 
 # --- Welcome message ---
@@ -33,11 +50,26 @@ while Running == True:
         print(Choicenum,":\t\t",choices)
         Choicenum +=1
   #  print(len(Choice)) -- testing for printing choices 
+
+  # --- menu picker ---
     try:
-        pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
+        pick =int(input("Please pick a choice from the list above:\t"))   #imput
 
         match pick:
             case 1:
+                Choiceparty =[""]
+                Choicepartynum = 1
+                for choices in Choiceparty :
+                    print(Choicepartynum,":\t\t",choices)
+                    Choicepartynum +=1
+
+                pass
+
+
+            case 2:
+                pass
+
+            case 3:
                 pass
     except:        
         print("sorry that is not a correct choice")        
