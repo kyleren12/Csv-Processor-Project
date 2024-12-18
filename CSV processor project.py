@@ -33,14 +33,16 @@ while Running == True:
         print(Choicenum,":\t\t",choices)
         Choicenum +=1
   #  print(len(Choice)) -- testing for printing choices 
-    pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
     try:
+        pick =int(input("Please pick a choice from the list above:\t"))      # change to cases
+
         match pick:
             case 1:
                 pass
-           
     except:        
-        print("sorry that is not a correct choice")
+        print("sorry that is not a correct choice")        
+           
+  
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
