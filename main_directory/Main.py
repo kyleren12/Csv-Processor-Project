@@ -1,10 +1,11 @@
 
-from functions import FilePrinter
+#from functions import FilePrinter
 from Constituency_creation import Constituency
 from Mp_creation import Mp
-from functions import functions
+from hello import *
 
 import csv
+
 
 
 # --- Creating my objects --- 
@@ -45,9 +46,9 @@ for row in data:
     create_constituency_objects(row)
     create_Mp_objects(row)
     # add constituency to party
-'''for object in constituency_objectlist:
-    print(object.get_Conname())
-    --- Testing the creation of my objects---
+'''#for object in constituency_objectlist:
+   # print(object.get_Conname())
+  #  --- Testing the creation of my objects---
 '''
 
 # --- Welcome message ---
@@ -85,6 +86,7 @@ while Running == True:
             
             # --- constituency options --- 
             case 3:
+
 
                 pass
     except:        
