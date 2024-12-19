@@ -1,6 +1,6 @@
 class Constituency:
     def __init__(self,row):
-        self.__Onsid = row["ONS ID"]
+        #self.__Onsid = row["ONS ID"]
         self.__Onsrid = row["ONS region ID"]
         self.__Conname = row["Constituency name"] #2 underscores makes it private
         self.__Region = row["Region name"]
@@ -33,7 +33,7 @@ class Constituency:
 
     # --- Getters ---
     '''used visual studio getter setters extension'''
-    @property
+    @property                               # Means i dont need to use brackets when calling methods
     def _Onsid(self):
         return self.__Onsid
 
@@ -45,7 +45,7 @@ class Constituency:
    
 
     @property
-    def _Conname(self):
+    def get_Conname(self):
         return self.__Conname
 
    

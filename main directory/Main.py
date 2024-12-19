@@ -1,13 +1,14 @@
-from functions import functions
-from functions import FilePrinter
-from classes import Constituency
-from classes import Mp
-from classes import Party
+
+#from functions import FilePrinter
+from Constituency_creation import Constituency
+from Mp_creation import Mp
+#from classes import Party
 import csv
 constituency_objectlist = []    # move to sepereate file 
 def create_constituency_objects(row):
     constituency_object = Constituency(row)
     constituency_objectlist.append(constituency_object)
+
 
 def create_Mp_objects(row):
     pass
@@ -22,9 +23,9 @@ tnum = 0   # temporary number
 try:
     with open('Data.csv', encoding="utf-8" ) as csvfile:     
         reader = csv.DictReader(csvfile)
-        for row in reader:
+        for raw in reader:                # used raw instead of row
             if tnum > 0:
-                data.append(row)
+                data.append(raw)
             tnum += 1    
   #  print(data) - testing the data
 
@@ -33,12 +34,14 @@ except FileNotFoundError:
 except Exception as e:
     print(f"unexpected error is  {e}")
 
+# --- Creating objects --- 
 for row in data: 
     create_constituency_objects(row)
     create_Mp_objects(row)
     # add constituency to party
-
-
+for object in constituency_objectlist:
+    print(object.get_Conname)
+'''
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -80,3 +83,4 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
+'''
