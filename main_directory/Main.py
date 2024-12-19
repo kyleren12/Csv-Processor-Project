@@ -63,7 +63,7 @@ for row in data:
 
 # --- Functions ---
  
-def Total_votes():
+def total_votes():
 
     '''adds together all valid and invalid votes to give total votes '''
     Tvotes = 0
@@ -75,7 +75,7 @@ def Total_votes():
 #Tvotes = Total_votes()
 #print(Tvotes)  --- testing 
 
-def Valid_votes():
+def valid_votes():
 
     '''adds all valid votes together'''
     Vvotes = 0
@@ -83,7 +83,7 @@ def Valid_votes():
         Vvotes += object.get_Vvotes()
     return Vvotes
 
-def Invalid_votes():
+def invalid_votes():
 
     '''adds all invalid votes together'''
     Ivotes = 0
@@ -125,24 +125,37 @@ while Running == True:
 
             case 2:
                 print("What would you like to enquire about?")
-                Choiceconstituency =["Display data for a MP","Display Mp gender statistics"]
-                Choiceconnum = 1
-                for choices in Choiceconstituency :
-                    print(Choiceconnum,":\t\t",choices)
-                    Choiceconnum +=1
+                choiceconstituency =["Display data for a MP","Display Mp gender statistics"]
+                choiceconnum = 1
+                for choices in choiceconstituency :
+                    print(choiceconnum,":\t\t",choices)
+                    choiceconnum +=1
                 try:
-                    Cpick = int(input("Please choose: "))
-                    match Cpick:
+                    cpick = int(input("Please choose: "))
+                    match cpick:
                             
                         case 1:
-                            conchoice = input("what constituency would you like to display the data for")
-                            conchoice = conchoice.lower()
-                            for object in constituency_objectlist:
+                            conchoice = input("What MP would you like to display the data for? ").strip().lower()
+                            try:
+                                for object in mp_objectlist: 
+                                    # Check if the full name, first name, or surname matches
+                                    if (
+                                        object.get_Mfullname().lower() == conchoice or
+                                        object.get_Mfname().lower() == conchoice or
+                                        object.get_Msname().lower() == conchoice
+                                    ):
+                                        print(f"MP Full Name: {object.get_Mfullname()}")
+                                        print(f"Party: {object.get_Mparty()}")
+                                        print(f"Votes Received: {object.get_Mvotes()}")
+                                        print(f"Constituency: {object.get_Mconname()}")
+                                        print(f"Region: {object.get_Mregion()}")
+                                        print(f"Country: {object.get_Mcountry()}")
                                     
-                                if object.get_Conname().lower() == conchoice:
-                                    print(object.get_Conname())
-                                    # print("For the constituency: ",object.get_Conname() "\n" )
-                                       
+
+                            except:  # If no MP matches the input
+                                print("No matching MP found. Please try again.")
+
+                             
                                     
 
                 except  Exception as e:
@@ -152,14 +165,14 @@ while Running == True:
             case 3:
                 try:
                     print("What would you like to enquire about?")
-                    Choiceconstituency =["Display data for a constituency",]
-                    Choiceconnum = 1
-                    for choices in Choiceconstituency :
-                        print(Choiceconnum,":\t\t",choices)
-                        Choiceconnum +=1
+                    choiceconstituency =["Display data for a constituency",]
+                    choiceconnum = 1
+                    for choices in choiceconstituency :
+                        print(choiceconnum,":\t\t",choices)
+                        choiceconnum +=1
                     try:
-                        Cpick = int(input("Please choose: "))
-                        match Cpick:
+                        cpick = int(input("Please choose: "))
+                        match cpick:
                             # --- General constituency data ---
                             case 1:
                                 conchoice = input("what constituency would you like to display the data for")
@@ -190,9 +203,12 @@ while Running == True:
             # --- total votes options--- 
             case 5:
                 #uses functions to return values that are used to make a percentage
-                T = Total_votes()
-                V =  Valid_votes()
-                I = Invalid_votes()
+
+                T = total_votes()
+                V =  valid_votes()
+                I = invalid_votes()
+                # Purposely used capitals for readability
+
                 percent = float(I/T)*100
                # percent = round(percent,2) 
                  # --- printing the results ---
