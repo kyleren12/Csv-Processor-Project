@@ -62,18 +62,33 @@ def Total_votes():
         Tvotes += object.get_Ivotes()
     return Tvotes
 
-Tvotes = Total_votes()
-print(Tvotes)
+#Tvotes = Total_votes()
+#print(Tvotes)  --- testing 
+
+def Valid_votes():
+
+    '''adds all valid votes together'''
+    Vvotes = 0
+    for object in constituency_objectlist:
+        Vvotes += object.get_Vvotes()
+    return Vvotes
+
+def Invalid_votes():
+
+    '''adds all invalid votes together'''
+    Ivotes = 0
+    for object in constituency_objectlist:
+        Ivotes += object.get_Ivotes()
+    return Ivotes
 
 
-'''
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
 # --- Main code body ---
 Running = True
 while Running == True:
-    print(" \033[1;37;40m  Please pick an option:") #sets colour to white 
+    print(" \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
     Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name","Total votes data"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
@@ -111,7 +126,13 @@ while Running == True:
 
             # --- total votes options--- 
             case 5:
-
+                T = Total_votes()
+                V =  Valid_votes()
+                I = Invalid_votes()
+                percent = float(I/T)
+               # percent = round(percent,2) 
+                print("\033[1;32;40m The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid")
+                print("This means that only",percent,"%""of the votes were invalid.")
                 pass
     except:        
         print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
@@ -120,4 +141,3 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
-'''
