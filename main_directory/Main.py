@@ -132,7 +132,7 @@ while Running == True:
                 T = Total_votes()
                 V =  Valid_votes()
                 I = Invalid_votes()
-                percent = float(I/T)
+                percent = float(I/T)*100
                # percent = round(percent,2) 
                  # --- printing the results ---
                 print("\033[1;32;40m The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid")
@@ -141,9 +141,11 @@ while Running == True:
                 save = input("\033[1;34;40m Would you like to save this to a file? Y/N")
                 try:
                     if save.strip().lower() == "y":
-                        name = input("What would you like the file to be called?:  ")
-                        f = open(name".txt","a")
-                        f.write("The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid","This means that only",percent,"%""of the votes were invalid.")
+                        name = input("What would you like the file to be called? (Please add .txt to the end):  ")
+                        f = open(name,"a")
+                        f.write("only ")
+                        f.write(str(percent))
+                        f.write("%""of the votes were invalid.")
                         f.close()
                     elif save.strip().lower() == "n":  
                         pass 
