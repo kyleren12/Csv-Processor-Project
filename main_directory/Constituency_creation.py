@@ -35,7 +35,6 @@ class Constituency:
             print(f"Error initializing Constituency: {e}")    # error handling 
 
         # --- Getters ---
-    '''used visual studio getter setters extension'''
                                   # Means i dont need to use brackets when calling methods
     def _Onsid(self):
         return self.__Onsid

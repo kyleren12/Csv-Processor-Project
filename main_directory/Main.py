@@ -129,12 +129,31 @@ while Running == True:
             case 3:
                 try:
                     print("What would you like to enquire about?")
-                    Choiceconstituency =[""]
+                    Choiceconstituency =["Display data for a constituency",]
                     Choiceconnum = 1
                     for choices in Choiceconstituency :
                         print(Choiceconnum,":\t\t",choices)
                         Choiceconnum +=1
-                except:
+                    try:
+                        Cpick = int(input("Please choose: "))
+                        match Cpick:
+                            
+                            case 1:
+                                conchoice = input("what constituency would you like to display the data for")
+                                conchoice = conchoice.lower()
+                                for object in constituency_objectlist:
+                                    
+                                    if object.get_Conname().lower() == conchoice:
+                                        print(object.get_Conname())
+                                        print("For the constituency: ",object.get_Conname() "/n" )
+                                       
+                                    
+
+                    except  Exception as e:
+                        print(f"unexpected error is  {e}")
+                       
+                except  Exception as e:
+                    print(f"unexpected error is  {e}")
                     pass
                 pass
 
