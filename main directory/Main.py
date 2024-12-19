@@ -1,9 +1,13 @@
 
-#from functions import FilePrinter
+from functions import FilePrinter
 from Constituency_creation import Constituency
 from Mp_creation import Mp
-#from classes import Party
+from functions import functions
+
 import csv
+
+
+# --- Creating my objects --- 
 constituency_objectlist = []    # move to sepereate file 
 def create_constituency_objects(row):
     constituency_object = Constituency(row)
@@ -50,7 +54,7 @@ print("Hello and welcome to my CSV Processor Project.")
 # --- Main code body ---
 Running = True
 while Running == True:
-    print("Pleas pick an option:")
+    print(" \033[1;37;40m  Please pick an option:") #sets colour to white 
     Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
@@ -79,7 +83,7 @@ while Running == True:
             case 3:
                 pass
     except:        
-        print("sorry that is not a correct choice")        
+        print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
            
   
 
