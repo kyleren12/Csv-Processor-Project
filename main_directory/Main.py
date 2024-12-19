@@ -9,14 +9,17 @@ import csv
 
 
 # --- Creating my objects --- 
-constituency_objectlist = []    # move to sepereate file 
+constituency_objectlist = []    
 def create_constituency_objects(row):
     constituency_object = Constituency(row)
     constituency_objectlist.append(constituency_object)
 
+mp_objectlist = []
+def create_mp_objects(row):
+     mp_object = Mp(row)
+     mp_objectlist.append(mp_object)
 
-def create_Mp_objects(row):
-    pass
+
 def create_Party_objects():
     pass
 
@@ -44,12 +47,16 @@ except Exception as e:
 # --- Creating objects --- 
 for row in data: 
     create_constituency_objects(row)
-    create_Mp_objects(row)
+    create_mp_objects(row)
+
+for object in mp_objectlist:
+    print(object.get_Mfullname())    
     # add constituency to party
 '''#for object in constituency_objectlist:
    # print(object.get_Conname())
   #  --- Testing the creation of my objects---
 '''
+
 
 # --- Functions ---
  
@@ -81,7 +88,7 @@ def Invalid_votes():
         Ivotes += object.get_Ivotes()
     return Ivotes
 
-
+'''
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -117,7 +124,13 @@ while Running == True:
             
             # --- constituency options --- 
             case 3:
-
+                try:
+                    print("What would you like to enquire about?")
+                    Choiceconstituency =[""]
+                    Choiceconnum = 1
+                    for choices in Choiceconstituency :
+                        print(Choiceconnum,":\t\t",choices)
+                        Choiceconnum +=1
 
                 pass
 
@@ -128,7 +141,7 @@ while Running == True:
 
             # --- total votes options--- 
             case 5:
-                '''uses functions to return values that are used to make a percentage'''
+                #uses functions to return values that are used to make a percentage
                 T = Total_votes()
                 V =  Valid_votes()
                 I = Invalid_votes()
@@ -160,3 +173,4 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
+'''
