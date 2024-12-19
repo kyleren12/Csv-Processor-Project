@@ -99,7 +99,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
     print(" \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
-    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name","Total votes data"] #Choices for main menu
+    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name","Total votes data","Read from a text file","Exit"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
@@ -160,15 +160,17 @@ while Running == True:
                     try:
                         Cpick = int(input("Please choose: "))
                         match Cpick:
-                            
+                            # --- General constituency data ---
                             case 1:
                                 conchoice = input("what constituency would you like to display the data for")
                                 conchoice = conchoice.lower()
                                 for object in constituency_objectlist:
                                     
                                     if object.get_Conname().lower() == conchoice:
-                                        print(object.get_Conname())
-                                       # print("For the constituency: ",object.get_Conname() "\n" )
+                                        Tcon = object.get_Vvotes() + object.get_Ivotes()
+                                        print("\033[1;36;40m For the constituency", object.get_Conname(), "\n", Tcon, "people cast a vote. Of which", object.get_Vvotes(),"were valid and", object.get_Ivotes(), "were invalid")
+                                        print("The current MP is", object.get_Fname(),object.get_Sname(),"They belong to the",object.get_Fparty(),"party.")
+                                        print("It is located in the region",object.get_Region(), "which is in the country", object.get_Country())
                                        
                                     
 
