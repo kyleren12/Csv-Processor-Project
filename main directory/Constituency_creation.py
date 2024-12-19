@@ -33,169 +33,147 @@ class Constituency:
 
     # --- Getters ---
     '''used visual studio getter setters extension'''
-    @property                               # Means i dont need to use brackets when calling methods
+                                  # Means i dont need to use brackets when calling methods
     def _Onsid(self):
         return self.__Onsid
 
    
-    @property
+    
     def _Onsrid(self):
         return self.__Onsrid
 
    
-
-    @property
     def get_Conname(self):
         return self.__Conname
 
    
-    @property
     def _Region(self):
         return self.__Region
 
    
-
-    @property
     def _Country(self):
         return self.__Country
 
-   
-    @property
+
     def _Ctype(self):
         return self.__Ctype
 
   
 
-    @property
     def _Fname(self):
         return self.__Fname
 
   
 
-    @property
     def _Sname(self):
         return self.__Sname
 
-    
-    @property
+
     def _Mgender(self):
         return self.__Mgender
 
    
 
-    @property
     def _Result(self):
         return self.__Result
 
-    @_Result.setter
-    def _Result(self, value):
-        self.__Result = value
-
-    @property
+   
     def _Fparty(self):
         return self.__Fparty
 
    
-    @property
     def _Sparty(self):
         return self.__Sparty
 
-    
 
-    @property
     def _Electorate(self):
         return self.__Electorate
 
    
-    @property
     def _Vvotes(self):
         return self.__Vvotes
 
   
-    @property
     def _Ivotes(self):
         return self.__Ivotes
 
     
-    @property
     def _Maj(self):
         return self.__Maj
 
     
 
-    @property
     def _Con(self):
         return self.__Con
 
     
 
-    @property
     def _Lab(self):
         return self.__Lab
 
    
-    @property
+
     def _Ld(self):
         return self.__Ld
 
     
 
-    @property
+    
     def _Ruk(self):
         return self.__Ruk
 
    
 
-    @property
+    
     def _Green(self):
         return self.__Green
 
    
-    @property
+    
     def _Snp(self):
         return self.__Snp
 
     
-    @property
+
     def _Pc(self):
         return self.__Pc
 
     
 
-    @property
+    
     def _Dup(self):
         return self.__Dup
 
    
 
-    @property
+    
     def _Sf(self):
         return self.__Sf
 
     
 
-    @property
+    
     def _Sdlp(self):
         return self.__Sdlp
 
     
-    @property
+    
     def _Uup(self):
         return self.__Uup
 
    
 
-    @property
+
     def _Apni(self):
         return self.__Apni
 
    
-    @property
+    
     def _Aoc(self):
         return self.__Aoc
 
 
-    @property
+
     def _Owow(self):
         return self.__Owow
 

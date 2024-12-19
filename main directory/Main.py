@@ -39,9 +39,11 @@ for row in data:
     create_constituency_objects(row)
     create_Mp_objects(row)
     # add constituency to party
-for object in constituency_objectlist:
-    print(object.get_Conname)
+'''for object in constituency_objectlist:
+    print(object.get_Conname())
+    --- Testing the creation of my objects---
 '''
+
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -83,4 +85,3 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
-'''
