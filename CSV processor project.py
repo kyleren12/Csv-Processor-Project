@@ -4,7 +4,7 @@ from classes import Constituency
 from classes import Mp
 from classes import Party
 import csv
-constituency_objectlist = []
+constituency_objectlist = []    # move to sepereate file 
 def create_constituency_objects(row):
     constituency_object = Constituency(row)
     constituency_objectlist.append(constituency_object)
@@ -15,7 +15,9 @@ def create_Party_objects():
     pass
 
 data = []
-tnum = 0
+
+tnum = 0   # temporary number
+
 # --- opening the CSV file ---
 try:
     with open('Data.csv', encoding="utf-8" ) as csvfile:     
@@ -53,7 +55,7 @@ while Running == True:
 
   # --- menu picker ---
     try:
-        pick =int(input("Please pick a choice from the list above:\t"))   #imput
+        pick =int(input("Please pick a choice from the list above:\t"))   #input
 
         match pick:
             case 1:
