@@ -1,6 +1,6 @@
 class Constituency:
     def __init__(self,row):
-        #self.__Onsid = row["ONS ID"]
+        #self.__Onsid = row["ONS ID"] - removed as it gave a method error
         self.__Onsrid = row["ONS region ID"]
         self.__Conname = row["Constituency name"] #2 underscores makes it private
         self.__Region = row["Region name"]
