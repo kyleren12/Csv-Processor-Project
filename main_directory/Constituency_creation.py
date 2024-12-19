@@ -13,24 +13,24 @@ class Constituency:
             self.__Result = row["Result"]
             self.__Fparty = row["First party"]
             self.__Sparty = row["Second party"]
-            self.__Electorate = int(row.get("Electorate", 0)) 
-            self.__Vvotes = row["Valid votes"]
-            self.__Ivotes = row["Invalid votes"]
-            self.__Maj = row["Majority"]
-            self.__Con = row["Con"]
-            self.__Lab = row["Lab"]
-            self.__Ld = row["LD"]
-            self.__Ruk = row["RUK"]
-            self.__Green = row["Green"]
-            self.__Snp = row["SNP"]
-            self.__Pc = row["PC"]
-            self.__Dup = row["DUP"]
-            self.__Sf = row["SF"]
-            self.__Sdlp = row["SDLP"]
-            self.__Uup = row["UUP"]
-            self.__Apni = row["APNI"]
-            self.__Aoc = row["All other candidates"]
-            self.__Owow = row["Of which other winner"]
+            self.__Electorate = int(row.get("Electorate", 0) or 0)
+            self.__Vvotes = int(row.get("Valid votes", 0) or 0)
+            self.__Ivotes = int(row.get("Invalid votes", 0) or 0)
+            self.__Maj = int(row.get("Majority", 0) or 0)
+            self.__Con = int(row.get("Con", 0) or 0)
+            self.__Lab = int(row.get("Lab", 0) or 0)
+            self.__Ld = int(row.get("LD", 0) or 0)
+            self.__Ruk = int(row.get("RUK", 0) or 0)
+            self.__Green = int(row.get("Green", 0) or 0)
+            self.__Snp = int(row.get("SNP", 0) or 0)
+            self.__Pc = int(row.get("PC", 0) or 0)
+            self.__Dup = int(row.get("DUP", 0) or 0)
+            self.__Sf = int(row.get("SF", 0) or 0)
+            self.__Sdlp = int(row.get("SDLP", 0) or 0)
+            self.__Uup = int(row.get("UUP", 0) or 0)
+            self.__Apni = int(row.get("APNI", 0) or 0)
+            self.__Aoc = int(row.get("All other candidates", 0) or 0)
+            self.__Owow = int(row.get("Of which other winner", 0) or 0)
         except:
             print(f"Error initializing Constituency: {e}")    # error handling 
 
@@ -42,7 +42,7 @@ class Constituency:
 
    
     
-    def _Onsrid(self):
+    def get_Onsrid(self):
         return self.__Onsrid
 
    
@@ -50,42 +50,42 @@ class Constituency:
         return self.__Conname
 
    
-    def _Region(self):
+    def get_Region(self):
         return self.__Region
 
    
-    def _Country(self):
+    def get_Country(self):
         return self.__Country
 
 
-    def _Ctype(self):
+    def get_Ctype(self):
         return self.__Ctype
 
   
 
-    def _Fname(self):
+    def get_Fname(self):
         return self.__Fname
 
   
 
-    def _Sname(self):
+    def get_Sname(self):
         return self.__Sname
 
 
-    def _Mgender(self):
+    def get_Mgender(self):
         return self.__Mgender
 
    
 
-    def _Result(self):
+    def get_Result(self):
         return self.__Result
 
    
-    def _Fparty(self):
+    def get_Fparty(self):
         return self.__Fparty
 
    
-    def _Sparty(self):
+    def get_Sparty(self):
         return self.__Sparty
 
 
@@ -93,91 +93,91 @@ class Constituency:
         return self.__Electorate
 
    
-    def _Vvotes(self):
+    def get_Vvotes(self):
         return self.__Vvotes
 
   
-    def _Ivotes(self):
+    def get_Ivotes(self):
         return self.__Ivotes
 
     
-    def _Maj(self):
+    def get_Maj(self):
         return self.__Maj
 
     
 
-    def _Con(self):
+    def get_Con(self):
         return self.__Con
 
     
 
-    def _Lab(self):
+    def get_Lab(self):
         return self.__Lab
 
    
 
-    def _Ld(self):
+    def get_Ld(self):
         return self.__Ld
 
     
 
     
-    def _Ruk(self):
+    def get_Ruk(self):
         return self.__Ruk
 
    
 
     
-    def _Green(self):
+    def get_Green(self):
         return self.__Green
 
    
     
-    def _Snp(self):
+    def get_Snp(self):
         return self.__Snp
 
     
 
-    def _Pc(self):
+    def get_Pc(self):
         return self.__Pc
 
     
 
     
-    def _Dup(self):
+    def get_Dup(self):
         return self.__Dup
 
    
 
     
-    def _Sf(self):
+    def get_Sf(self):
         return self.__Sf
 
     
 
     
-    def _Sdlp(self):
+    def get_Sdlp(self):
         return self.__Sdlp
 
     
     
-    def _Uup(self):
+    def get_Uup(self):
         return self.__Uup
 
    
 
 
-    def _Apni(self):
+    def get_Apni(self):
         return self.__Apni
 
    
     
-    def _Aoc(self):
+    def get_Aoc(self):
         return self.__Aoc
 
 
 
-    def _Owow(self):
+    def get_Owow(self):
         return self.__Owow
 
    

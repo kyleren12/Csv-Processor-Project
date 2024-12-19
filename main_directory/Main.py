@@ -54,9 +54,12 @@ for row in data:
 # --- Functions ---
  
 def Total_votes():
+
+    '''adds together all valid and invalid votes to give total votes '''
     Tvotes = 0
     for object in constituency_objectlist:
-        Tvotes += object.get_Electorate()
+        Tvotes += object.get_Vvotes()
+        Tvotes += object.get_Ivotes()
     return Tvotes
 
 Tvotes = Total_votes()
