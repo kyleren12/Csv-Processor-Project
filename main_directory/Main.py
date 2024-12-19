@@ -95,7 +95,7 @@ def female_mp():
     '''adds all female MPs'''
     females = 0
     for object in mp_objectlist:
-        if object.get_Mgender().lower == "female":
+        if object.get_Mgender().lower() == "female":
             females += 1
     return females
 
@@ -103,7 +103,7 @@ def male_mp():
     '''adds all male MPs'''
     males = 0
     for object in mp_objectlist:
-        if object.get_Mgender().lower == "male":
+        if object.get_Mgender().lower() == "male":
             males += 1
     return males
 
@@ -111,6 +111,7 @@ def female_gender_percent():
     '''percentage of mps who are female '''
     fmale = female_mp()
     male = male_mp()
+    total =
     f_gender_percent = fmale/male*100
     return f_gender_percent
 
@@ -146,7 +147,7 @@ while Running == True:
         match pick:
             # --- party options ---
             case 1:
-                k = female_mp()
+                k = male_gender_percent()
                 print(k)
                 '''
                 Choiceparty =[""]
