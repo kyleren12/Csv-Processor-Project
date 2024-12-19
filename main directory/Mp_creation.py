@@ -1,6 +1,6 @@
 class Mp:
-    def __init__(self,name,party,gender,votes):
-        self.__MName = name #2 underscores makes it private
+    def __init__(self,Mprow):
+        self.__MName = Mprow #2 underscores makes it private
         self.__MParty = party
         self.__MGender = gender
         self.__MVotes = votes

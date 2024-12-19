@@ -19,6 +19,8 @@ def create_Mp_objects(row):
 def create_Party_objects():
     pass
 
+
+# --- list of all csv file data ---
 data = []
 
 tnum = 0   # temporary number
@@ -67,6 +69,7 @@ while Running == True:
         pick =int(input("Please pick a choice from the list above:\t"))   #input
 
         match pick:
+            # --- party options ---
             case 1:
                 Choiceparty =[""]
                 Choicepartynum = 1
@@ -76,11 +79,13 @@ while Running == True:
 
                 pass
 
-
+            # --- candidate name options---
             case 2:
                 pass
-
+            
+            # --- constituency options --- 
             case 3:
+
                 pass
     except:        
         print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
