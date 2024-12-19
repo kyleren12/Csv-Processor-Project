@@ -91,6 +91,39 @@ def invalid_votes():
         Ivotes += object.get_Ivotes()
     return Ivotes
 
+def female_mp():
+    '''adds all female MPs'''
+    females = 0
+    for object in mp_objectlist:
+        if object.get_Mgender().lower == "female":
+            females += 1
+    return females
+
+def male_mp():
+    '''adds all male MPs'''
+    males = 0
+    for object in mp_objectlist:
+        if object.get_Mgender().lower == "male":
+            males += 1
+    return males
+
+def female_gender_percent():
+    '''percentage of mps who are female '''
+    fmale = female_mp()
+    male = male_mp()
+    f_gender_percent = fmale/male
+    return f_gender_percent
+
+
+def male_gender_percent():
+    '''percentage of mps who are male '''
+    fmale = female_mp()
+    male = male_mp()
+    m_gender_percent = male/fmale
+    return m_gender_percent
+
+
+
 
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
@@ -99,7 +132,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
     print(" \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
-    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name","Total votes data","Read from a text file","Exit"] #Choices for main menu
+    Choice = [" Candidate party information"," Candidate information"," Parliamentary seat name (constituency) information","Search by region name","Total votes data","Read from a text file","Exit"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
@@ -144,18 +177,23 @@ while Running == True:
                                         object.get_Mfname().lower() == conchoice or
                                         object.get_Msname().lower() == conchoice
                                     ):
-                                        print(f"MP Full Name: {object.get_Mfullname()}")
-                                        print(f"Party: {object.get_Mparty()}")
-                                        print(f"Votes Received: {object.get_Mvotes()}")
-                                        print(f"Constituency: {object.get_Mconname()}")
-                                        print(f"Region: {object.get_Mregion()}")
-                                        print(f"Country: {object.get_Mcountry()}")
+                                        # print out the 
+                                        print("MP Full Name:", object.get_Mfullname())
+                                        print("Party:", object.get_Mparty())
+                                        print("Votes Received:", object.get_Mvotes())
+                                        print("Constituency:", object.get_Mconname())
+                                        print("Region:", object.get_Mregion())
+                                        print("Country:", object.get_Mcountry())
                                     
 
                             except:  # If no MP matches the input
                                 print("No matching MP found. Please try again.")
+                        
 
-                             
+                        # --- Gender statistics ---
+                        case 2:
+                            print("")
+                    
                                     
 
                 except  Exception as e:
