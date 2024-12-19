@@ -9,7 +9,7 @@ class Mp:
         self.__Mregion = Mprow["Region name"]
         self.__Mcountry = Mprow["Country name"]
         self.__Mfullname = Mprow ["Member first name"] + " " + Mprow["Member surname"]
-
+        self.__Mpartyvotes = int(Mprow.get(Mprow["First party"], 0) or 0)
 
 
 
@@ -46,7 +46,9 @@ class Mp:
 
     def get_Mvotes(self):
         return self.__Mvotes
-
+    
+    def get_Mpartyvotes(self):
+        return self.__Mpartyvotes
     
 
         

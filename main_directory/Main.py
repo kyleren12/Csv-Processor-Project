@@ -145,7 +145,7 @@ while Running == True:
                                     
                                     if object.get_Conname().lower() == conchoice:
                                         print(object.get_Conname())
-                                        print("For the constituency: ",object.get_Conname() "/n" )
+                                        print("For the constituency: ",object.get_Conname() "\n" )
                                        
                                     
 
