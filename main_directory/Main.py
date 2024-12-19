@@ -49,13 +49,16 @@ for row in data:
     create_constituency_objects(row)
     create_mp_objects(row)
 
-for object in mp_objectlist:
-    print(object.get_Mfullname())    
+
+
+# --- tests ---
+#for object in mp_objectlist:
+   # print(object.get_Mfullname())    
     # add constituency to party
-'''#for object in constituency_objectlist:
+#for object in constituency_objectlist:
    # print(object.get_Conname())
   #  --- Testing the creation of my objects---
-'''
+
 
 
 # --- Functions ---
@@ -88,7 +91,7 @@ def Invalid_votes():
         Ivotes += object.get_Ivotes()
     return Ivotes
 
-'''
+
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -131,7 +134,8 @@ while Running == True:
                     for choices in Choiceconstituency :
                         print(Choiceconnum,":\t\t",choices)
                         Choiceconnum +=1
-
+                except:
+                    pass
                 pass
 
 
@@ -173,4 +177,3 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
-'''
