@@ -120,19 +120,36 @@ while Running == True:
 
 
                 pass
+
+
             case 4:
                 pass
             
 
             # --- total votes options--- 
             case 5:
+                '''uses functions to return values that are used to make a percentage'''
                 T = Total_votes()
                 V =  Valid_votes()
                 I = Invalid_votes()
                 percent = float(I/T)
                # percent = round(percent,2) 
+                 # --- printing the results ---
                 print("\033[1;32;40m The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid")
                 print("This means that only",percent,"%""of the votes were invalid.")
+                #--- options to save the inputs --- 
+                save = input("\033[1;34;40m Would you like to save this to a file? Y/N")
+                try:
+                    if save.strip().lower() == "y":
+                        name = input("What would you like the file to be called?:  ")
+                        f = open(name".txt","a")
+                        f.write("The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid","This means that only",percent,"%""of the votes were invalid.")
+                        f.close()
+                    elif save.strip().lower() == "n":  
+                        pass 
+                except Exception as e:
+                    print(f"unexpected error is  {e}")
+
                 pass
     except:        
         print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
