@@ -3,7 +3,7 @@
 from Constituency_creation import Constituency
 from Mp_creation import Mp
 from hello import *
-
+from Vote_functions import * 
 import csv
 
 
@@ -51,6 +51,19 @@ for row in data:
   #  --- Testing the creation of my objects---
 '''
 
+# --- Functions ---
+ 
+def Total_votes():
+    Tvotes = 0
+    for object in constituency_objectlist:
+        Tvotes += object.get_Electorate()
+    return Tvotes
+
+Tvotes = Total_votes()
+print(Tvotes)
+
+
+'''
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -58,7 +71,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
     print(" \033[1;37;40m  Please pick an option:") #sets colour to white 
-    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name"] #Choices for main menu
+    Choice = ["Search by candidate party","Search by candidate Name","Search by parliamentary seat name (constituency)","Search by region name","Total votes data"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
@@ -89,6 +102,14 @@ while Running == True:
 
 
                 pass
+            case 4:
+                pass
+            
+
+            # --- total votes options--- 
+            case 5:
+
+                pass
     except:        
         print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
            
@@ -96,3 +117,4 @@ while Running == True:
 
 #print(functions.hello()) # testing importing functions from other files
 # test to see if branches merge after commits
+'''

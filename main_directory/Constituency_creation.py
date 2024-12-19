@@ -1,37 +1,40 @@
 class Constituency:
     def __init__(self,row):
-        #self.__Onsid = row["ONS ID"] - removed as it gave a method error
-        self.__Onsrid = row["ONS region ID"]
-        self.__Conname = row["Constituency name"] #2 underscores makes it private
-        self.__Region = row["Region name"]
-        self.__Country = row["Country name"]
-        self.__Ctype = row["Constituency type"]
-        self.__Fname = row["Member first name"]
-        self.__Sname = row["Member surname"]
-        self.__Mgender = row["Member gender"]
-        self.__Result = row["Result"]
-        self.__Fparty = row["First party"]
-        self.__Sparty = row["Second party"]
-        self.__Electorate = row["Electorate"]
-        self.__Vvotes = row["Valid votes"]
-        self.__Ivotes = row["Invalid votes"]
-        self.__Maj = row["Majority"]
-        self.__Con = row["Con"]
-        self.__Lab = row["Lab"]
-        self.__Ld = row["LD"]
-        self.__Ruk = row["RUK"]
-        self.__Green = row["Green"]
-        self.__Snp = row["SNP"]
-        self.__Pc = row["PC"]
-        self.__Dup = row["DUP"]
-        self.__Sf = row["SF"]
-        self.__Sdlp = row["SDLP"]
-        self.__Uup = row["UUP"]
-        self.__Apni = row["APNI"]
-        self.__Aoc = row["All other candidates"]
-        self.__Owow = row["Of which other winner"]
+        try:
+            #self.__Onsid = row["ONS ID"] - removed as it gave a method error
+            self.__Onsrid = row["ONS region ID"]
+            self.__Conname = row["Constituency name"] #2 underscores makes it private
+            self.__Region = row["Region name"]
+            self.__Country = row["Country name"]
+            self.__Ctype = row["Constituency type"]
+            self.__Fname = row["Member first name"]
+            self.__Sname = row["Member surname"]
+            self.__Mgender = row["Member gender"]
+            self.__Result = row["Result"]
+            self.__Fparty = row["First party"]
+            self.__Sparty = row["Second party"]
+            self.__Electorate = int(row.get("Electorate", 0)) 
+            self.__Vvotes = row["Valid votes"]
+            self.__Ivotes = row["Invalid votes"]
+            self.__Maj = row["Majority"]
+            self.__Con = row["Con"]
+            self.__Lab = row["Lab"]
+            self.__Ld = row["LD"]
+            self.__Ruk = row["RUK"]
+            self.__Green = row["Green"]
+            self.__Snp = row["SNP"]
+            self.__Pc = row["PC"]
+            self.__Dup = row["DUP"]
+            self.__Sf = row["SF"]
+            self.__Sdlp = row["SDLP"]
+            self.__Uup = row["UUP"]
+            self.__Apni = row["APNI"]
+            self.__Aoc = row["All other candidates"]
+            self.__Owow = row["Of which other winner"]
+        except:
+            print(f"Error initializing Constituency: {e}")    # error handling 
 
-    # --- Getters ---
+        # --- Getters ---
     '''used visual studio getter setters extension'''
                                   # Means i dont need to use brackets when calling methods
     def _Onsid(self):
@@ -86,7 +89,7 @@ class Constituency:
         return self.__Sparty
 
 
-    def _Electorate(self):
+    def get_Electorate(self) -> int:
         return self.__Electorate
 
    
@@ -179,8 +182,6 @@ class Constituency:
 
    
         
-
-
 
 
 
