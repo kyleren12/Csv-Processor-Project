@@ -12,6 +12,10 @@ class Mp:
         self.__Mpartyvotes = int(Mprow.get(Mprow["First party"], 0) or 0)
 
 
+       
+
+   
+
 
     
     #--- getters ---
@@ -49,7 +53,6 @@ class Mp:
     
     def get_Mpartyvotes(self):
         return self.__Mpartyvotes
-    
 
         
     def get_Mconname(self):

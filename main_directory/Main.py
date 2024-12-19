@@ -122,8 +122,31 @@ while Running == True:
                 pass
 
             # --- candidate name options---
+
             case 2:
-                pass
+                print("What would you like to enquire about?")
+                Choiceconstituency =["Display data for a MP","Display Mp gender statistics"]
+                Choiceconnum = 1
+                for choices in Choiceconstituency :
+                    print(Choiceconnum,":\t\t",choices)
+                    Choiceconnum +=1
+                try:
+                    Cpick = int(input("Please choose: "))
+                    match Cpick:
+                            
+                        case 1:
+                            conchoice = input("what constituency would you like to display the data for")
+                            conchoice = conchoice.lower()
+                            for object in constituency_objectlist:
+                                    
+                                if object.get_Conname().lower() == conchoice:
+                                    print(object.get_Conname())
+                                    # print("For the constituency: ",object.get_Conname() "\n" )
+                                       
+                                    
+
+                except  Exception as e:
+                    print(f"unexpected error is  {e}")
             
             # --- constituency options --- 
             case 3:
@@ -145,7 +168,7 @@ while Running == True:
                                     
                                     if object.get_Conname().lower() == conchoice:
                                         print(object.get_Conname())
-                                        print("For the constituency: ",object.get_Conname() "\n" )
+                                       # print("For the constituency: ",object.get_Conname() "\n" )
                                        
                                     
 
@@ -189,8 +212,13 @@ while Running == True:
                     print(f"unexpected error is  {e}")
 
                 pass
-    except:        
-        print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
+
+
+
+    except Exception as e:
+                print(f" \033[1;31;40m unexpected error is  {e}")        
+    #except:        
+       # print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
            
   
 
