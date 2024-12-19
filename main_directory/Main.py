@@ -111,7 +111,7 @@ def female_gender_percent():
     '''percentage of mps who are female '''
     fmale = female_mp()
     male = male_mp()
-    f_gender_percent = fmale/male
+    f_gender_percent = fmale/male*100
     return f_gender_percent
 
 
@@ -119,7 +119,7 @@ def male_gender_percent():
     '''percentage of mps who are male '''
     fmale = female_mp()
     male = male_mp()
-    m_gender_percent = male/fmale
+    m_gender_percent = male/fmale*100
     return m_gender_percent
 
 
@@ -146,12 +146,15 @@ while Running == True:
         match pick:
             # --- party options ---
             case 1:
+                k = female_mp()
+                print(k)
+                '''
                 Choiceparty =[""]
                 Choicepartynum = 1
                 for choices in Choiceparty :
                     print(Choicepartynum,":\t\t",choices)
                     Choicepartynum +=1
-
+                    '''
                 pass
 
             # --- candidate name options---
@@ -192,9 +195,14 @@ while Running == True:
 
                         # --- Gender statistics ---
                         case 2:
-                            print("")
-                    
-                                    
+                            fmp = female_mp()
+                            mmp = male_mp()
+                            fgp =female_gender_percent()
+                            mgp =male_gender_percent()
+                            print("\033[1;35;40m Male MP's:  ", mmp) # changes colour to magenta
+                            print(" Female MP's:  ", fmp)
+                            print(" Percent of male MP's:  ", mgp)
+                            print(" Percent of female MP's:  ", fgp)        
 
                 except  Exception as e:
                     print(f"unexpected error is  {e}")
