@@ -5,6 +5,7 @@ class Party:
         self.__Pparty = Prow["First party"]
         self.__Pgender =Prow["Member gender"]
         self.__Pvotes = int(Prow.get("Valid votes", 0) or 0)
+        self.__Pivotes = int(Prow.get("Invalid votes", 0) or 0)
         self.__Pconname = Prow["Constituency name"]
         self.__Pregion = Prow["Region name"]
         self.__Pcountry = Prow["Country name"]
@@ -13,6 +14,12 @@ class Party:
 
 
     
+    
+
+    def get_Pivotes(self):
+        return self.__Pivotes
+
+
     def get_Pfname(self):
         return self.__Pfname
 

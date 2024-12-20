@@ -126,8 +126,33 @@ def male_gender_percent():
     m_gender_percent = round(male/total*100,2)
     return m_gender_percent
 
+#--- party functions --- 
+
+def valid_votes_for_party(party_search):
+    'returns the amount of valid votes a party gets'
+    party_votes = 0
+    party_search = party_search.lower()
+    for object in party_objectlist:
+        if object.get_Pparty().lower() == party_search:
+            party_votes += object.get_Pvotes()
+    return party_votes         
+
+def invalid_votes_for_party(party_search):
+    'returns the amount of invalid votes a party gets'
+    party_votes = 0
+    party_search = party_search.lower()
+    for object in party_objectlist:
+        if object.get_Pparty().lower() == party_search:
+            party_votes += object.get_Pivotes()
+    return party_votes            
 
 
+def total_votes_for_party(party_search):
+    'generates the amount of votes a party has recieved in total'
+    valid = valid_votes_for_party(party_search)
+    invalid = invalid_votes_for_party(party_search)
+    total_party_votes = valid + invalid
+    return total_party_votes
 
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
@@ -152,13 +177,38 @@ while Running == True:
             case 1:
                 
                 
-                Choiceparty =[""]
-                Choicepartynum = 1
-                for choices in Choiceparty :
-                    print(Choicepartynum,":\t\t",choices)
-                    Choicepartynum +=1
+                choiceparty =["Display data for a Party"]
+                choicepartynum = 1
+                for choices in choiceparty :
+                    print(choicepartynum,":\t\t",choices)
+                    choicepartynum +=1
                 
-                pass
+                ppick = int(input("Please choose:   "))
+
+                try: # error handling
+                     match ppick:
+                         case 1:
+                            party_search = input(""" Which party would you like information about: 
+                                                Con, Lab, LD, RUK, Green, SNP, PC, DUP, SF, SDLP, UUP, APNI """)
+                            
+                            v_votes_party = valid_votes_for_party(party_search)
+                            i_votes_party = invalid_votes_for_party(party_search)
+                            t_votes_party = total_votes_for_party(party_search)
+                            t_votes = total_votes()
+                            party_percent_of_total_votes = round(t_votes_party/t_votes*100,2)
+                            print("\033[1;34;40m Total votes for the party:  ",t_votes_party,"Valid votes: ",v_votes_party, "Invalid votes:  ",i_votes_party)
+                            print("The total amount of votes cast overall was ",t_votes, "this means that the", party_search,"party, won",party_percent_of_total_votes,"%, of the total votes")
+                            save_choice = input("would you like to save this result? y/n      ")
+                            try:
+                                if save_choice.lower() == "y":
+                                    name_choice = input("What would you like the file to be called? (Please add .txt to the end): ")
+
+
+                            except:
+                                pass    
+
+                except Exception as e:
+                    print(f"unexpected error is  {e}")
 
             # --- candidate name options---
 
@@ -178,6 +228,7 @@ while Running == True:
                             try:
                                 for object in mp_objectlist: 
                                     # Check if the full name, first name, or surname matches
+                                    # https://python-forum.io/thread-4073.html used as inspiration
                                     if (
                                         object.get_Mfullname().lower() == conchoice or
                                         object.get_Mfname().lower() == conchoice or
@@ -211,12 +262,6 @@ while Running == True:
                             
                             
                                                         
-
-                          
-
-
-
-
                 except  Exception as e:
                     print(f"unexpected error is  {e}")
             
@@ -262,15 +307,15 @@ while Running == True:
             case 5:
                 #uses functions to return values that are used to make a percentage
 
-                T = total_votes()
-                V =  valid_votes()
-                I = invalid_votes()
+                to_vote = total_votes()
+                va_vote =  valid_votes()
+                in_vote = invalid_votes()
                 # Purposely used capitals for readability
 
-                percent = float(I/T)*100
+                percent = float(in_vote/to_vote)*100
                # percent = round(percent,2) 
                  # --- printing the results ---
-                print("\033[1;32;40m The total amount of votes was",T,"of these",V,"were valid and",I,"were invalid")
+                print("\033[1;32;40m The total amount of votes was",to_vote,"of these",va_vote,"were valid and",in_vote,"were invalid")
                 print("This means that only",percent,"%""of the votes were invalid.")
                 #--- options to save the inputs --- 
                 save = input("\033[1;34;40m Would you like to save this to a file? Y/N")
@@ -280,7 +325,7 @@ while Running == True:
                         f = open(name,"a")
                         f.write("only ")
                         f.write(str(percent))
-                        f.write(" %""of the votes were invalid.")
+                        f.write(" %" " of the votes were invalid.")
                         f.close()
                     elif save.strip().lower() == "n":  
                         pass 
