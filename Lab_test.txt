@@ -1,0 +1,8 @@
+Party name: lab
+ Total votes for the party:17437222
+ Valid votes for the party:17365935
+ invalid votes for the party:71287
+ Total votes overall:28889759
+ Percentage that party won: 60.36%
+ Members voted in: 410
+ Constituencies won: 410

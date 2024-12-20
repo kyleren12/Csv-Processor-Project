@@ -170,7 +170,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
     print(" \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
-    Choice = [" Candidate party information"," Candidate information"," Parliamentary seat name (constituency) information","Search by region name","Total votes data","Read from a text file","Exit"] #Choices for main menu
+    Choice = [" Candidate party information"," Candidate information"," Parliamentary seat name (constituency) information","Read from a text file","Total votes data","Exit"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
@@ -217,9 +217,23 @@ while Running == True:
                                 if save_choice.lower() == "y":
                                     name_choice = input("What would you like the file to be called? (Please add .txt to the end): ")
                                     f = open(name_choice,"a")
-                                    f.write("Party name: ")
-                                    #f.write(str(percent))
-                                   # f.write(" %" " of the votes were invalid.")
+                                    f.write("Party name: ")  
+                                    f.write(party_search)
+                                    f.write("\n Total votes for the party:")
+                                    f.write(str(t_votes_party))
+                                    f.write("\n Valid votes for the party:")
+                                    f.write(str(v_votes_party))
+                                    f.write("\n invalid votes for the party:")
+                                    f.write(str(i_votes_party))
+                                    f.write("\n Total votes overall:")
+                                    f.write(str(t_votes))
+                                    f.write("\n Percentage that party won: ")
+                                    f.write(str(party_percent_of_total_votes))
+                                    f.write("%")
+                                    f.write("\n Members voted in: ")
+                                    f.write(str(a_mp))
+                                    f.write("\n Constituencies won: ")
+                                    f.write(str(a_mp))
                                     f.close()
                                     pass
 
@@ -319,8 +333,8 @@ while Running == True:
 
 
             case 4:
-                pass
-            
+                file_ask = input("Have you created a file with this program already? y/n    ")
+                if file_ask.lower()
 
             # --- total votes options--- 
             case 5:
