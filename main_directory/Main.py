@@ -200,10 +200,30 @@ while Running == True:
                             mmp = male_mp()
                             fgp =female_gender_percent()
                             mgp =male_gender_percent()
-                            print("\033[1;35;40m Male MP's:  ", mmp) # changes colour to magenta
-                            print(" Female MP's:  ", fmp)
-                            print(" Percent of male MP's:  ", mgp)
-                            print(" Percent of female MP's:  ", fgp)        
+                            output = (
+                            "\Male MP's:  ", mmp, "\n" # changes colour to magenta
+                            " Female MP's:  ", fmp,"\n"
+                            " Percent of male MP's:  ", mgp,"%","\n"
+                            " Percent of female MP's:  ", fgp,"%" )        
+                            print("\033[1;35;40m",output)
+                            
+                            save = input("\033[1;34;40m Would you like to save this to a file? Y/N: ")
+                            try:
+                                if save.strip().lower() == "y":
+                                    name = input("What would you like the file to be called? (Please add .txt to the end): ")
+                                    with open(name, "a", encoding="utf-8") as f:
+                                        f.write(output)  # Writing the output to the file
+                                    print(f"Data successfully saved to {name}.")
+                                elif save.strip().lower() == "n":
+                                    print("Data not saved.")
+                            except Exception as e:
+                                print(f"Unexpected error: {e}")
+                                                        
+
+                          
+
+
+
 
                 except  Exception as e:
                     print(f"unexpected error is  {e}")
@@ -222,6 +242,7 @@ while Running == True:
                         match cpick:
                             # --- General constituency data ---
                             case 1:
+                                # tested with ashfield
                                 conchoice = input("what constituency would you like to display the data for")
                                 conchoice = conchoice.lower()
                                 for object in constituency_objectlist:
@@ -231,8 +252,6 @@ while Running == True:
                                         print("\033[1;36;40m For the constituency", object.get_Conname(), "\n", Tcon, "people cast a vote. Of which", object.get_Vvotes(),"were valid and", object.get_Ivotes(), "were invalid")
                                         print("The current MP is", object.get_Fname(),object.get_Sname(),"They belong to the",object.get_Fparty(),"party.")
                                         print("It is located in the region",object.get_Region(), "which is in the country", object.get_Country())
-                                       
-                                    
 
                     except  Exception as e:
                         print(f"unexpected error is  {e}")
