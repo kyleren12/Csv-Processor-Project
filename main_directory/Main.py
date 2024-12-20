@@ -372,9 +372,14 @@ while Running == True:
                 except Exception as e:
                     print(f"unexpected error is  {e}")
 
-                pass
-
-
+            case 6:
+                exit = input("Do you wish to exit the program? y/n ")
+                if exit.lower() == "y":
+                    print("Thank you for using this program, Goodbye.")
+                    Running = False
+                    break
+                else:
+                    pass
 
     except Exception as e:
                 print(f" \033[1;31;40m unexpected error is  {e}")        
