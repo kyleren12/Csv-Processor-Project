@@ -35,12 +35,12 @@ class Constituency:
             print(f"Error initializing Constituency: {e}")    # error handling 
 
         # --- Getters ---
-                                  # Means i dont need to use brackets when calling methods
+                                  # @property Means i dont need to use brackets when calling methods
     def _Onsid(self):
         return self.__Onsid
 
    
-    
+    @property              # example for read me
     def get_Onsrid(self):
         return self.__Onsrid
 
