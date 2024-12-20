@@ -1,8 +1,31 @@
 # CSV-Processor-Project
 
-A project to show the data from a csv file in a user interface.
+A project to show the data from the 2024 election by reading the data.csv file.
+The data.csv file has the data for constituencies on rows and this program reads them and gives an output
 
+# Use cases 
+<h1>Choose Option: The main menu provides multiple options for the user to select from:</h1>
 
+<li> Party Information: Allows retrieving data related to political parties. </li>
+
+<li>Candidate Information: Provides information about MPs, including gender statistics.</li>
+
+<li>Constituency Information: Displays information about constituencies, such as total votes and current MPs.</li>
+
+<li>Read from Text File: Enables users to read saved results from a text file.</li>
+
+<li>Total Votes Data: Shows overall vote statistics (valid and invalid votes).</li>
+
+<li>Exit: Exits the program. </li>
+<h2> Requirements  </h2> 
+<li>Python </li>
+<li> Data.csv must be in the main directory of the program.</li>
+<li>If not using visual studio code: the scripts are split into multiple files so they may have to be moved together to run properly if you are using something like IDLE </li>
+    
+<h3> Test table</h3>
+<li>See attached document called test table.</li>
+
+<h4> Code </h4>
 
 # Class Diagram and README for Constituency, Mp, and Party Classes
 
