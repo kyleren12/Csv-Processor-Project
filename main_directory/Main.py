@@ -2,13 +2,14 @@
 #from functions import FilePrinter
 from Constituency_creation import Constituency
 from Mp_creation import Mp
-from hello import *
+from Party_creation import Party
+from hello import * # used to test importing all and wildcards
 from Vote_functions import * 
 import csv
 
 
 
-# --- Creating my objects --- 
+# --- functions for Creating my objects --- 
 constituency_objectlist = []    
 def create_constituency_objects(row):
     constituency_object = Constituency(row)
@@ -19,9 +20,10 @@ def create_mp_objects(row):
      mp_object = Mp(row)
      mp_objectlist.append(mp_object)
 
-
-def create_Party_objects():
-    pass
+party_objectlist = []
+def create_Party_objects(row):
+    party_object = Party(row)
+    party_objectlist.append(party_object)
 
 
 # --- list of all csv file data ---
@@ -48,7 +50,7 @@ except Exception as e:
 for row in data: 
     create_constituency_objects(row)
     create_mp_objects(row)
-
+    create_Party_objects(row)
 
 
 # --- tests ---
@@ -242,7 +244,7 @@ while Running == True:
                                         print("\033[1;36;40m For the constituency", object.get_Conname(), "\n", Tcon, "people cast a vote. Of which", object.get_Vvotes(),"were valid and", object.get_Ivotes(), "were invalid")
                                         print("The current MP is", object.get_Fname(),object.get_Sname(),"They belong to the",object.get_Fparty(),"party.")
                                         print("It is located in the region",object.get_Region(), "which is in the country", object.get_Country())
-
+                                        print("There are",object.get_Electorate(),"registered voters for this seat")
                     except  Exception as e:
                         print(f"unexpected error is  {e}")
                        
@@ -278,7 +280,7 @@ while Running == True:
                         f = open(name,"a")
                         f.write("only ")
                         f.write(str(percent))
-                        f.write("%""of the votes were invalid.")
+                        f.write(" %""of the votes were invalid.")
                         f.close()
                     elif save.strip().lower() == "n":  
                         pass 
