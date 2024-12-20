@@ -331,10 +331,16 @@ while Running == True:
                     pass
                 pass
 
-
+            # --- File reader --- 
             case 4:
                 file_ask = input("Have you created a file with this program already? y/n    ")
-                if file_ask.lower()
+                if file_ask.lower() == "y":
+                    file_name = input("What was the file called exactly:    ")
+                    try:
+                        f = open(file_name + ".txt","r")
+                        print(f.read())
+                    except FileNotFoundError:
+                        print("There is no file with this name.")
 
             # --- total votes options--- 
             case 5:
