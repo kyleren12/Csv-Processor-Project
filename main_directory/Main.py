@@ -4,7 +4,6 @@ from Constituency_creation import Constituency
 from Mp_creation import Mp
 from Party_creation import Party
 from hello import * # used to test importing all and wildcards
-from Vote_functions import * 
 import csv
 
 
@@ -268,7 +267,7 @@ while Running == True:
                                         object.get_Msname().lower() == conchoice
                                     ):
                                         # print out the 
-                                        print("MP Full Name:", object.get_Mfullname())
+                                        print("\033[1;32;40m MP Full Name:", object.get_Mfullname())
                                         print("Party:", object.get_Mparty())
                                         print("Votes Received:", object.get_Mvotes())
                                         print("Constituency:", object.get_Mconname())
@@ -286,14 +285,10 @@ while Running == True:
                             mmp = male_mp()
                             fgp =female_gender_percent()
                             mgp =male_gender_percent()
-                             # changes colour to magenta
-                            output = (
-                            "Male MP's:  ", mmp, "\n"
-                            " Female MP's:  ", fmp,"\n"
-                            " Percent of male MP's:  ", mgp,"%","\n"
-                            " Percent of female MP's:  ", fgp,"%" )        
-                            print("\033[1;35;40m",output)
-                            
+                             # changes colour to magenta 
+                            print("\n \033[1;35;40mMale MP's:  ",mmp,"\n Female MP's: ",fmp,"\n Percent of male MP's:  ",mgp,"%","\n Percent of female MP's:  ", fgp,"%"  )
+                           
+                         
                             
                                                         
                 except  Exception as e:
