@@ -17,15 +17,60 @@ The data.csv file has the data for constituencies on rows and this program reads
 <li>Total Votes Data: Shows overall vote statistics (valid and invalid votes).</li>
 
 <li>Exit: Exits the program. </li>
-<h2> Requirements  </h2> 
+<h1> Requirements  </h1> 
 <li>Python </li>
 <li> Data.csv must be in the main directory of the program.</li>
 <li>If not using visual studio code: the scripts are split into multiple files so they may have to be moved together to run properly if you are using something like IDLE </li>
     
-<h3> Test table</h3>
+<h1> Test table</h1>
 <li>See attached document called test table.</li>
 
-<h4> Code </h4>
+<h1> Code </h1>
+
+
+![CSV Processor Project](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/66f5ee42-6c1a-4f24-a001-d8fc6f7f49c3)
+
+<li>This project relied heavily on the use of classes such as this one my constituency class.
+It takes several paramaters from the CSV data on initialisation to create the constituency objects </li>
+<li> I used two underscores at the start to show my values are private</li>
+
+![User Interface Example](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/46ecbf1b-7d43-4cbf-b747-fba76517bcef)
+
+
+<li>It uses getter and functions to return values whilst still keeping the data encapsulated. </li>
+<li>To make some of the setters i used the visual studio codes getters and setters extension. However this used  @property for the getters and i did not fully understand how to use it so I rewrote them to not use it. If i were to do this project again in the future I would learn how to use these. </li>
+
+![Image Description](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/68b8457a-1cba-44bb-9ce3-b833858e5531)
+
+
+<li>To get the information from the csv I used the dict reader module, I iterated through and appended the information to a list so it can be accessed by the program</li>
+<li>I used try excepts to prevent the program from breaking</li>
+
+![Screenshot of Code](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/63adb270-0b7d-4574-8b48-678839792125)
+
+<li>Here are the functions where I used Lists and iteration to create the objects and store them on lists. </li>
+<li>This is efficient as it is done at the beggining of the program only but can be used at any point</li>
+<li> To improve my program I could have used a class that handles the class creation. This would neaten up the code and make it more efficient. </li>
+
+![image](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/b8b19272-7978-42a6-a08a-4147784483c2)
+
+<li> Here are some of the functions i used in my code. I used the objects and their associated methods to retrieve the csv data and use it.</li>
+
+![image](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/48aaf097-14bf-4a05-90aa-6a40acc25814)
+
+<li>My main code loop is running on a while loop so the menu is brought up until the user exits deliberately.</li>
+<li>You can also see that i change the colour of the text outputed, i got the idea from  https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python. It allows different information to stand out more </li>
+
+![image](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/b7a6cdb2-a0fb-487b-aa28-982a7d503b6c)
+
+<li>For most of my menu selection I used a match case. this worked well and allowed me to create dynamic menues however in future i would create a better menu system.</li>
+
+![image](https://olympus.ntu.ac.uk/N1313484/CSV-Processor-Project/assets/2494/c55c1719-5cb2-40f3-abd3-12f22b620ec0)
+
+<li>Here i learned a better way to create if statments with multiple criteria. From: https://python-forum.io/thread-4073.html</li>
+
+
+
 
 # Class Diagram and README for Constituency, Mp, and Party Classes
 
