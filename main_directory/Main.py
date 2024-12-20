@@ -388,11 +388,9 @@ while Running == True:
                     Running = False   
                 else:
                     pass
-
-    except Exception as e:
-                print(f" \033[1;31;40m unexpected error is  {e}")        
-    #except:        
-       # print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
+      
+    except:        
+       print(" \033[1;31;40m Sorry that is not a correct choice")    # sets colour to red    
            
   
 
