@@ -154,6 +154,7 @@ def total_votes_for_party(party_search):
     return total_party_votes
 
 def total_amount_mp(party_search):
+    'Gives total amount of MPs a party has'
     amount_mp = 0 
     for object in party_objectlist:
         if object.get_Pparty().lower() == party_search:
@@ -169,7 +170,7 @@ print("Hello and welcome to my CSV Processor Project.")
 Running = True
 while Running == True:
     print("\n \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
-    Choice = [" Candidate party information"," Candidate information"," Parliamentary seat name (constituency) information","Read from a text file","Total votes data","Exit"] #Choices for main menu
+    Choice = ["Candidate party information","Candidate information","Parliamentary seat name (constituency) information","Read from a text file","Total votes data","Exit"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
         print(Choicenum,":\t\t",choices)
@@ -210,12 +211,13 @@ while Running == True:
                             print("The",party_search," party had",a_mp,"members voted in. This means they won ",a_mp,"constituencies.")
                             
                             
-                            
+                            # --- saves choice to .txt file
                             save_choice = input("\033[1;34;40m would you like to save this result? y/n      ")
                             try:
                                 if save_choice.lower() == "y":
                                     name_choice = input("What would you like the file to be called? (Please add .txt to the end): ")
                                     f = open(name_choice,"a")
+                                    #writing to the file 
                                     f.write("Party name: ")  
                                     f.write(party_search)
                                     f.write("\n Total votes for the party:")
@@ -319,7 +321,7 @@ while Running == True:
                                         print("The current MP is", object.get_Fname(),object.get_Sname(),"They belong to the",object.get_Fparty(),"party.")
                                         print("It is located in the region",object.get_Region(), "which is in the country", object.get_Country())
                                         print("There are",object.get_Electorate(),"registered voters for this seat")
-
+                            # --- Constituency electorate --- 
                             case 2:
                                 constituency_choice = input("WHich constituency would you like to know the electorate for:  ")
                                 constituency_choice = constituency_choice.lower()
@@ -371,11 +373,11 @@ while Running == True:
                         f.write(str(percent))
                         f.write(" %" " of the votes were invalid.")
                         f.close()
-                    elif save.strip().lower() == "n":  
+                    elif save.strip().lower() == "n":  #strip.() removes spaces
                         pass 
                 except Exception as e:
                     print(f"unexpected error is  {e}")
-
+                # --- Exit---
             case 6:
                 exit = input("Do you wish to exit the program? y/n ")
                 if exit.lower() == "y":
