@@ -169,7 +169,7 @@ print("Hello and welcome to my CSV Processor Project.")
 # --- Main code body ---
 Running = True
 while Running == True:
-    print(" \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
+    print("\n \033[1;37;40m  Please pick an option:") #sets colour to white    from https://www.studytonight.com/python-howtos/how-to-print-colored-text-in-python 
     Choice = [" Candidate party information"," Candidate information"," Parliamentary seat name (constituency) information","Read from a text file","Total votes data","Exit"] #Choices for main menu
     Choicenum = 1
     for choices in Choice :
@@ -333,12 +333,13 @@ while Running == True:
 
             # --- File reader --- 
             case 4:
+                # https://www.w3schools.com/python/python_file_open.asp used to help remind me 
                 file_ask = input("Have you created a file with this program already? y/n    ")
                 if file_ask.lower() == "y":
                     file_name = input("What was the file called exactly:    ")
                     try:
                         f = open(file_name + ".txt","r")
-                        print(f.read())
+                        print("\033[1;33;40m",f.read())
                     except FileNotFoundError:
                         print("There is no file with this name.")
 
