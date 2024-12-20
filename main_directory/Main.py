@@ -207,17 +207,7 @@ while Running == True:
                             " Percent of female MP's:  ", fgp,"%" )        
                             print("\033[1;35;40m",output)
                             
-                            save = input("\033[1;34;40m Would you like to save this to a file? Y/N: ")
-                            try:
-                                if save.strip().lower() == "y":
-                                    name = input("What would you like the file to be called? (Please add .txt to the end): ")
-                                    with open(name, "a", encoding="utf-8") as f:
-                                        f.write(output)  # Writing the output to the file
-                                    print(f"Data successfully saved to {name}.")
-                                elif save.strip().lower() == "n":
-                                    print("Data not saved.")
-                            except Exception as e:
-                                print(f"Unexpected error: {e}")
+                            
                                                         
 
                           
