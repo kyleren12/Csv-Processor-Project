@@ -286,8 +286,9 @@ while Running == True:
                             mmp = male_mp()
                             fgp =female_gender_percent()
                             mgp =male_gender_percent()
+                             # changes colour to magenta
                             output = (
-                            "\Male MP's:  ", mmp, "\n" # changes colour to magenta
+                            "Male MP's:  ", mmp, "\n"
                             " Female MP's:  ", fmp,"\n"
                             " Percent of male MP's:  ", mgp,"%","\n"
                             " Percent of female MP's:  ", fgp,"%" )        
@@ -376,8 +377,7 @@ while Running == True:
                 exit = input("Do you wish to exit the program? y/n ")
                 if exit.lower() == "y":
                     print("Thank you for using this program, Goodbye.")
-                    Running = False
-                    break
+                    Running = False   
                 else:
                     pass
 
