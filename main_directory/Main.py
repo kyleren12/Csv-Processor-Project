@@ -303,7 +303,7 @@ while Running == True:
             case 3:
                 try:
                     print("What would you like to enquire about?")
-                    choiceconstituency =["Display data for a constituency",]
+                    choiceconstituency =["Display data for a constituency","Total registered voters in the seat (electorate)"]
                     choiceconnum = 1
                     for choices in choiceconstituency :
                         print(choiceconnum,":\t\t",choices)
@@ -324,6 +324,14 @@ while Running == True:
                                         print("The current MP is", object.get_Fname(),object.get_Sname(),"They belong to the",object.get_Fparty(),"party.")
                                         print("It is located in the region",object.get_Region(), "which is in the country", object.get_Country())
                                         print("There are",object.get_Electorate(),"registered voters for this seat")
+
+                            case 2:
+                                constituency_choice = input("WHich constituency would you like to know the electorate for:  ")
+                                constituency_choice = constituency_choice.lower()
+                                for object in constituency_objectlist:
+                                    if object.get_Conname().lower() == constituency_choice:
+                                        print("\033[1;34;40m Total electorate for constituency ",object.get_Electorate())
+
                     except  Exception as e:
                         print(f"unexpected error is  {e}")
                        
