@@ -111,8 +111,8 @@ def female_gender_percent():
     '''percentage of mps who are female '''
     fmale = female_mp()
     male = male_mp()
-    total =
-    f_gender_percent = fmale/male*100
+    total =fmale + male
+    f_gender_percent = round(fmale/total*100,2)
     return f_gender_percent
 
 
@@ -120,7 +120,8 @@ def male_gender_percent():
     '''percentage of mps who are male '''
     fmale = female_mp()
     male = male_mp()
-    m_gender_percent = male/fmale*100
+    total = fmale + male
+    m_gender_percent = round(male/total*100,2)
     return m_gender_percent
 
 
@@ -147,15 +148,14 @@ while Running == True:
         match pick:
             # --- party options ---
             case 1:
-                k = male_gender_percent()
-                print(k)
-                '''
+                
+                
                 Choiceparty =[""]
                 Choicepartynum = 1
                 for choices in Choiceparty :
                     print(Choicepartynum,":\t\t",choices)
                     Choicepartynum +=1
-                    '''
+                
                 pass
 
             # --- candidate name options---
