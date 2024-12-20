@@ -154,6 +154,15 @@ def total_votes_for_party(party_search):
     total_party_votes = valid + invalid
     return total_party_votes
 
+def total_amount_mp(party_search):
+    amount_mp = 0 
+    for object in party_objectlist:
+        if object.get_Pparty().lower() == party_search:
+            amount_mp += 1
+    return amount_mp
+
+
+
 # --- Welcome message ---
 print("Hello and welcome to my CSV Processor Project.")
 
@@ -196,16 +205,26 @@ while Running == True:
                             t_votes_party = total_votes_for_party(party_search)
                             t_votes = total_votes()
                             party_percent_of_total_votes = round(t_votes_party/t_votes*100,2)
-                            print("\033[1;34;40m Total votes for the party:  ",t_votes_party,"Valid votes: ",v_votes_party, "Invalid votes:  ",i_votes_party)
+                            a_mp = total_amount_mp(party_search)
+                            print("\033[1;31;40m Total votes for the",party_search,"party:  ",t_votes_party,"Valid votes: ",v_votes_party, "Invalid votes:  ",i_votes_party)
                             print("The total amount of votes cast overall was ",t_votes, "this means that the", party_search,"party, won",party_percent_of_total_votes,"%, of the total votes")
-                            save_choice = input("would you like to save this result? y/n      ")
+                            print("The",party_search," party had",a_mp,"members voted in. This means they won ",a_mp,"constituencies.")
+                            
+                            
+                            
+                            save_choice = input("\033[1;34;40m would you like to save this result? y/n      ")
                             try:
                                 if save_choice.lower() == "y":
                                     name_choice = input("What would you like the file to be called? (Please add .txt to the end): ")
+                                    f = open(name_choice,"a")
+                                    f.write("Party name: ")
+                                    #f.write(str(percent))
+                                   # f.write(" %" " of the votes were invalid.")
+                                    f.close()
+                                    pass
 
-
-                            except:
-                                pass    
+                            except Exception as e:
+                                print(f"unexpected error is  {e}")    
 
                 except Exception as e:
                     print(f"unexpected error is  {e}")
