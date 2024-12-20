@@ -11,114 +11,115 @@ A project to show the data from a csv file in a user interface.
 ```mermaid
 classDiagram
     class Constituency {
-        - __Onsrid
-        - __Conname
-        - __Region
-        - __Country
-        - __Ctype
-        - __Fname
-        - __Sname
-        - __Mgender
-        - __Result
-        - __Fparty
-        - __Sparty
-        - __Electorate
-        - __Vvotes
-        - __Ivotes
-        - __Maj
-        - __Con
-        - __Lab
-        - __Ld
-        - __Ruk
-        - __Green
-        - __Snp
-        - __Pc
-        - __Dup
-        - __Sf
-        - __Sdlp
-        - __Uup
-        - __Apni
-        - __Aoc
-        - __Owow
-        + get_Onsrid()
-        + get_Conname()
-        + get_Region()
-        + get_Country()
-        + get_Ctype()
-        + get_Fname()
-        + get_Sname()
-        + get_Mgender()
-        + get_Result()
-        + get_Fparty()
-        + get_Sparty()
-        + get_Electorate()
-        + get_Vvotes()
-        + get_Ivotes()
-        + get_Maj()
-        + get_Con()
-        + get_Lab()
-        + get_Ld()
-        + get_Ruk()
-        + get_Green()
-        + get_Snp()
-        + get_Pc()
-        + get_Dup()
-        + get_Sf()
-        + get_Sdlp()
-        + get_Uup()
-        + get_Apni()
-        + get_Aoc()
-        + get_Owow()
+        +__Onsid : int
+        +__Onsrid : int
+        +__Conname : string
+        +__Region : string
+        +__Country : string
+        +__Ctype : string
+        +__Fname : string
+        +__Sname : string
+        +__Mgender : string
+        +__Result : string
+        +__Fparty : string
+        +__Sparty : string
+        +__Electorate : int
+        +__Vvotes : int
+        +__Ivotes : int
+        +__Maj : int
+        +__Con : int
+        +__Lab : int
+        +__Ld : int
+        +__Ruk : int
+        +__Green : int
+        +__Snp : int
+        +__Pc : int
+        +__Dup : int
+        +__Sf : int
+        +__Sdlp : int
+        +__Uup : int
+        +__Apni : int
+        +__Aoc : int
+        +__Owow : int
+        +__Onsrid()
+        +get_Onsrid() : int
+        +get_Conname() : string
+        +get_Region() : string
+        +get_Country() : string
+        +get_Ctype() : string
+        +get_Fname() : string
+        +get_Sname() : string
+        +get_Mgender() : string
+        +get_Result() : string
+        +get_Fparty() : string
+        +get_Sparty() : string
+        +get_Electorate() : int
+        +get_Vvotes() : int
+        +get_Ivotes() : int
+        +get_Maj() : int
+        +get_Con() : int
+        +get_Lab() : int
+        +get_Ld() : int
+        +get_Ruk() : int
+        +get_Green() : int
+        +get_Snp() : int
+        +get_Pc() : int
+        +get_Dup() : int
+        +get_Sf() : int
+        +get_Sdlp() : int
+        +get_Uup() : int
+        +get_Apni() : int
+        +get_Aoc() : int
+        +get_Owow() : int
     }
 
     class Mp {
-        - __Mfname
-        - __Msname
-        - __Mparty
-        - __Mgender
-        - __Mvotes
-        - __Mconname
-        - __Mregion
-        - __Mcountry
-        - __Mfullname
-        - __Mpartyvotes
-        + get_Mfullname()
-        + get_Mfname()
-        + get_Msname()
-        + get_Mparty()
-        + get_Mgender()
-        + get_Mvotes()
-        + get_Mpartyvotes()
-        + get_Mconname()
-        + get_Mregion()
-        + get_Mcountry()
+        +__Mfname : string
+        +__Msname : string
+        +__Mparty : string
+        +__Mgender : string
+        +__Mvotes : int
+        +__Mconname : string
+        +__Mregion : string
+        +__Mcountry : string
+        +__Mfullname : string
+        +__Mpartyvotes : int
+        +get_Mfullname() : string
+        +get_Mfname() : string
+        +get_Msname() : string
+        +get_Mparty() : string
+        +get_Mgender() : string
+        +get_Mvotes() : int
+        +get_Mpartyvotes() : int
+        +get_Mconname() : string
+        +get_Mregion() : string
+        +get_Mcountry() : string
     }
 
     class Party {
-        - __Pfname
-        - __Psname
-        - __Pparty
-        - __Pgender
-        - __Pvotes
-        - __Pivotes
-        - __Pconname
-        - __Pregion
-        - __Pcountry
-        - __Pfullname
-        - __Ppartyvotes
-        + get_Pivotes()
-        + get_Pfname()
-        + get_Psname()
-        + get_Pparty()
-        + get_Pgender()
-        + get_Pvotes()
-        + get_Pconname()
-        + get_Pregion()
-        + get_Pcountry()
-        + get_Pfullname()
-        + get_Ppartyvotes()
+        +__Pfname : string
+        +__Psname : string
+        +__Pparty : string
+        +__Pgender : string
+        +__Pvotes : int
+        +__Pivotes : int
+        +__Pconname : string
+        +__Pregion : string
+        +__Pcountry : string
+        +__Pfullname : string
+        +__Ppartyvotes : int
+        +get_Pivotes() : int
+        +get_Pfname() : string
+        +get_Psname() : string
+        +get_Pparty() : string
+        +get_Pgender() : string
+        +get_Pvotes() : int
+        +get_Pconname() : string
+        +get_Pregion() : string
+        +get_Pcountry() : string
+        +get_Pfullname() : string
+        +get_Ppartyvotes() : int
     }
-
 ```
 
 
